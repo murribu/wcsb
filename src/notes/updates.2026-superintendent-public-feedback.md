@@ -2,18 +2,18 @@
 id: 2026-superintendent-public-feedback
 title: 2026 Superintendent Public Feedback
 desc: ""
-updated: 1796398628844
+updated: 1796422100472
 created: 1795181965943
 nav_order: 991
 ---
 
 # What the Community Told the Superintendent Search
 
-The ThoughtExchange survey for the superintendent search closed on Sunday, November 15. About 3,400 people shared 3,673 thoughts about what they want in our next superintendent, and then rated each other's thoughts on a scale of 1 to 5 stars.
+The ThoughtExchange survey for the superintendent search closed on Sunday, November 15. According to ZEAL Education Group's leadership profile, 4,584 people took part. They shared 3,685 thoughts about what they want in our next superintendent, then rated each other's thoughts on a scale of 1 to 5 stars. There were a total of 111,401 individual ratings.
 
 I went through the highest and lowest rated thoughts to see what jumped out.
 
-One caveat on how this works: ThoughtExchange shows each thought to a random sample of participants, so each thought was rated by roughly 30-40 people, not by everyone. And like any opt-in survey, it reflects the people who chose to participate, not necessarily the whole county.
+One caveat on how this works: ThoughtExchange shows each thought to a random sample of participants, so each thought got roughly 30 ratings, not one from everyone. And like any opt-in survey, it reflects the people who chose to participate, not necessarily the whole county.
 
 ## Highest Rated: Teachers
 
@@ -31,7 +31,7 @@ Other highly rated thoughts (all around 4.5 stars):
 - Be a champion of public schools
 - Support what is already working, with humility rather than a "power-driven, arrogant leader"
 
-These numbers come from the ThoughtExchange results page that was available after the survey closed. I reviewed it on November 16; the page has since been taken down. If you'd like to see my screenshots, reply and I'll share them.
+The participation numbers come from ZEAL's leadership profile. The star ratings come from the ThoughtExchange results page that was available after the survey closed. I reviewed it on November 16; the page has since been taken down. If you'd like to see my screenshots, reply and I'll share them.
 
 ## Lowest Rated
 
@@ -48,15 +48,15 @@ Not everything in the bottom tier was political, though. Ideas like eliminating 
 
 ## What It Means
 
-Across a large number of participants, there was strong agreement: support teachers, keep what's working, and keep politics out of it. Calls to steer the district in a more ideological direction were rated low by the people who took part.
+ZEAL found a low level of overall agreement across all 3,685 thoughts, but the highest rated ones pointed the same way: support teachers, keep what's working, and keep politics out of it. Calls to steer the district in a more ideological direction were rated low by the people who took part.
 
-ZEAL Education Group will now use this feedback, along with the 48 stakeholder meetings they held last month, to write the leadership profile for the job. The board will vote on that profile at a special called meeting this **Monday, December 7**.
+ZEAL has now published the leadership profile, built from this feedback and the 48 stakeholder meetings they held last month. Teacher support is the first theme it lists. Another theme is local experience: many people want someone who has been a classroom teacher and administrator, understands the culture here, and can "hit the ground running." The board will vote on the profile at a special called meeting this **Monday, December 7**.
 
 ## What Comes Next
 
-If the board approves the profile, applications open Tuesday, December 8, and close Monday, January 4.
+If the board approves the profile, applications open Tuesday, December 8, and close Monday, January 4. The new superintendent will start June 1, 2027.
 
-After that, ZEAL plans to bring the board a slate of 8 to 10 candidates. The board voted in October to hold interviews in closed session under the new state law. But the board's attorneys pointed out that any vote to narrow the list has to happen in a public meeting, with candidates identified by number instead of name.
+Once applications close, ZEAL plans to bring the board a slate of 8 to 10 candidates. The board voted in October to hold interviews in closed session under the new state law.
 
 A couple of things are still up in the air:
 
