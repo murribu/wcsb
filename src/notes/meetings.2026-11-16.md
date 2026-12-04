@@ -1,13 +1,13 @@
 ---
 id: november2026
 title: Fairview Elementary Debate Pushes Capital Plan to December
-desc: ''
-updated: 1794952498033
+desc: ""
+updated: 1794954162532
 created: 1794951442523
 nav_order: 966
 ---
 
-The Williamson County School Board held its November voting meeting on Monday, the 16th. All board members were present. No one signed up for public comment.
+The Williamson County School Board held its November voting meeting on Monday, the 16th. All board members were present. No one signed up for public comment for the second month in a row.
 
 [Voting Meeting Agenda](https://meeting.boeconnect.net/Public/Agenda/566?meeting=778200)
 
@@ -43,7 +43,7 @@ Mr. Bostic said that Fairview Elementary was built in 1962, is the oldest school
 
 [[people.board.Donna Clements]] and [[people.board.Jennifer Parker Konyn]] both spoke in favor of the idea. [[people.board.Randy Allen]] said he couldn't tell what the numbers would look like, and suggested waiting so the board could compare two versions of the plan side by side.
 
-Ms. Hibma then made a motion to amend the motion, pushing the capital plan to the December 7 special called meeting. Ms. Calcote seconded, and that passed 11-1, with Mr. Bostic voting no.
+Ms. Hibma then made a motion to amend the motion, pushing the capital plan to the December 7 special called meeting, echoing Dr. Allen's concerns. Ms. Calcote seconded, and that passed 11-1, with Mr. Bostic voting no.
 
 Then things got confusing. They never voted on Mr. Bostic's original amendment, but Ms. Hibma's had now passed. Mr. Bostic was not clear about what they had just voted on and asked if he could go back and change his "no" to a "yes." Regardless, the board then voted 12-0 on the motion as amended, which officially moved the capital plan to December 7.
 
@@ -53,4 +53,4 @@ Dr. Reeves announced that ZEAL will present the leadership profile at the Decemb
 
 ## Call to Action
 
-Usually, the board does not meet in December, but there will be a special called meeting to vote on the Superintendent Profile from ZEAL on Monday, December 7.
+Usually, the board does not meet in December, but there will be a special called meeting to vote on the Superintendent Profile from ZEAL on Monday, December 7. Your presence makes a difference.

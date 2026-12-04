@@ -2,8 +2,9 @@
 id: 2026-election-results
 title: 2026 Election Results
 desc: ''
-updated: 1787003973213
+updated: 1795181987608
 created: 1787002920415
+nav_order: 992
 ---
 
 In the 2026 elections, here were the results:
